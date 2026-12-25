@@ -1,0 +1,1 @@
+['Hinh2_mat_tham_chieu_va_PA_chon.png', 'Hinh3_ti_le_chon_dung_theo_FE.png', 'Hinh4_hoi_tiec_theo_IGD.png', 'PhuLuc_quet_trong_so.png']

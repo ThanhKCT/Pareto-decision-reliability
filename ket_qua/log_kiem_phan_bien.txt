@@ -1,0 +1,96 @@
+=== (1) ENTROPY
+SS70 goc w=0.904/0.096 | +hang so (TB f1) vao f1: 0.703/0.297 | f2 x1000: 0.904/0.096
+SS70 min-max loi ich w=0.332/0.668 | +hang so: 0.332/0.668 | f2 x1000: 0.332/0.668
+   TOPSIS-vec goc -> PA 1 (799.8; 99.47) | min-max -> PA 8 (877.35; 95.18)
+   TOPSIS-mm  goc -> PA 1 (799.8; 99.47) | min-max -> PA 14 (955.5; 93.245)
+   VIKOR      goc -> PA 1 (799.8; 99.47) | min-max -> PA 14 (955.5; 93.245)
+   Ly tuong   goc -> PA 1 (799.8; 99.47) | min-max -> PA 14 (955.5; 93.245)
+W100 goc w=0.628/0.372 | +hang so (TB f1) vao f1: 0.296/0.704 | f2 x1000: 0.628/0.372
+W100 min-max loi ich w=0.580/0.420 | +hang so: 0.580/0.420 | f2 x1000: 0.580/0.420
+   TOPSIS-vec goc -> PA 25 (3691.2; 12.083) | min-max -> PA 25 (3691.2; 12.083)
+   TOPSIS-mm  goc -> PA 25 (3691.2; 12.083) | min-max -> PA 25 (3691.2; 12.083)
+   VIKOR      goc -> PA 25 (3691.2; 12.083) | min-max -> PA 25 (3691.2; 12.083)
+   Ly tuong   goc -> PA 25 (3691.2; 12.083) | min-max -> PA 25 (3691.2; 12.083)
+P2 goc w=0.499/0.501 | +hang so (TB f1) vao f1: 0.201/0.799 | f2 x1000: 0.499/0.501
+P2 min-max loi ich w=0.434/0.566 | +hang so: 0.434/0.566 | f2 x1000: 0.434/0.566
+   TOPSIS-vec goc -> PA 17 (18.876; 13.645) | min-max -> PA 18 (20; 13.013)
+   TOPSIS-mm  goc -> PA 17 (18.876; 13.645) | min-max -> PA 20 (21.125; 12.432)
+   VIKOR      goc -> PA 17 (18.876; 13.645) | min-max -> PA 18 (20; 13.013)
+   Ly tuong   goc -> PA 17 (18.876; 13.645) | min-max -> PA 18 (20; 13.013)
+
+P2 so mat 640 | so luot 160
+
+=== (2) SO LUOT / SO MAT
+SS70 so mat 600 | so (alg,FE,luot) khac nhau 600 | so (alg,luot) khac nhau 150
+W100 so luot 60 | so mat 240
+P2 so mat 640 | so luot 160
+
+=== (3) MAU SO MENH DE 1
+TOPSIS-mm  TONG du dieu kien 2406 chon dung 2406
+      SS70 w1=0.1 PA15  du dk= 174 dung= 174 hoa=0
+      SS70 w1=0.3 PA14  du dk= 172 dung= 172 hoa=0
+      SS70 w1=0.5 PA9   du dk= 182 dung= 182 hoa=0
+      SS70 w1=0.7 PA1   du dk= 188 dung= 188 hoa=0
+      SS70 w1=0.9 PA1   du dk= 188 dung= 188 hoa=0
+      W100 w1=0.1 PA75  du dk= 142 dung= 142 hoa=0
+      W100 w1=0.3 PA55  du dk= 135 dung= 135 hoa=0
+      W100 w1=0.5 PA25  du dk= 140 dung= 140 hoa=0
+      W100 w1=0.7 PA25  du dk= 140 dung= 140 hoa=0
+      W100 w1=0.9 PA10  du dk= 140 dung= 140 hoa=0
+      P2 w1=0.1 PA33  du dk= 125 dung= 125 hoa=0
+      P2 w1=0.3 PA28  du dk= 123 dung= 123 hoa=0
+      P2 w1=0.5 PA17  du dk= 185 dung= 185 hoa=0
+      P2 w1=0.7 PA10  du dk= 155 dung= 155 hoa=0
+      P2 w1=0.9 PA1   du dk= 217 dung= 217 hoa=0
+Ly tuong   TONG du dieu kien 2317 chon dung 2317
+      SS70 w1=0.1 PA15  du dk= 174 dung= 174 hoa=0
+      SS70 w1=0.3 PA14  du dk= 172 dung= 172 hoa=0
+      SS70 w1=0.5 PA9   du dk= 182 dung= 182 hoa=0
+      SS70 w1=0.7 PA8   du dk= 187 dung= 187 hoa=0
+      SS70 w1=0.9 PA1   du dk= 188 dung= 188 hoa=0
+      W100 w1=0.1 PA73  du dk= 137 dung= 137 hoa=0
+      W100 w1=0.3 PA55  du dk= 135 dung= 135 hoa=0
+      W100 w1=0.5 PA25  du dk= 140 dung= 140 hoa=0
+      W100 w1=0.7 PA25  du dk= 140 dung= 140 hoa=0
+      W100 w1=0.9 PA10  du dk= 140 dung= 140 hoa=0
+      P2 w1=0.1 PA33  du dk= 125 dung= 125 hoa=0
+      P2 w1=0.3 PA26  du dk=  96 dung=  96 hoa=0
+      P2 w1=0.5 PA17  du dk= 185 dung= 185 hoa=0
+      P2 w1=0.7 PA13  du dk= 159 dung= 159 hoa=0
+      P2 w1=0.9 PA2   du dk= 157 dung= 157 hoa=0
+VIKOR      TONG du dieu kien 2466 chon dung 2466
+      SS70 w1=0.1 PA15  du dk= 174 dung= 174 hoa=0
+      SS70 w1=0.3 PA14  du dk= 172 dung= 172 hoa=0
+      SS70 w1=0.5 PA9   du dk= 182 dung= 182 hoa=0
+      SS70 w1=0.7 PA8   du dk= 187 dung= 187 hoa=0
+      SS70 w1=0.9 PA1   du dk= 188 dung= 188 hoa=0
+      W100 w1=0.1 PA75  du dk= 142 dung= 142 hoa=0
+      W100 w1=0.3 PA55  du dk= 135 dung= 135 hoa=0
+      W100 w1=0.5 PA25  du dk= 140 dung= 140 hoa=0
+      W100 w1=0.7 PA25  du dk= 140 dung= 140 hoa=0
+      W100 w1=0.9 PA3   du dk= 140 dung= 140 hoa=0
+      P2 w1=0.1 PA34  du dk= 217 dung= 217 hoa=0
+      P2 w1=0.3 PA23  du dk=  88 dung=  88 hoa=0
+      P2 w1=0.5 PA17  du dk= 185 dung= 185 hoa=0
+      P2 w1=0.7 PA13  du dk= 159 dung= 159 hoa=0
+      P2 w1=0.9 PA1   du dk= 217 dung= 217 hoa=0
+Diem gay   TONG du dieu kien 507 chon dung 507
+      SS70 w1=0.5 PA9   du dk= 182 dung= 182 hoa=0
+      W100 w1=0.5 PA25  du dk= 140 dung= 140 hoa=0
+      P2 w1=0.5 PA17  du dk= 185 dung= 185 hoa=0
+TOPSIS-vec TONG du dieu kien 2400 chon dung 2348
+      SS70 w1=0.1 PA14  du dk= 172 dung= 172 hoa=0
+      SS70 w1=0.3 PA8   du dk= 187 dung= 187 hoa=0
+      SS70 w1=0.5 PA1   du dk= 188 dung= 188 hoa=0
+      SS70 w1=0.7 PA1   du dk= 188 dung= 188 hoa=0
+      SS70 w1=0.9 PA1   du dk= 188 dung= 188 hoa=0
+      W100 w1=0.1 PA75  du dk= 142 dung= 142 hoa=0
+      W100 w1=0.3 PA55  du dk= 135 dung= 135 hoa=0
+      W100 w1=0.5 PA25  du dk= 140 dung= 140 hoa=0
+      W100 w1=0.7 PA24  du dk= 142 dung= 133 hoa=0
+      W100 w1=0.9 PA3   du dk= 140 dung= 140 hoa=0
+      P2 w1=0.1 PA33  du dk= 125 dung= 125 hoa=0
+      P2 w1=0.3 PA26  du dk=  96 dung=  63 hoa=0
+      P2 w1=0.5 PA17  du dk= 185 dung= 185 hoa=0
+      P2 w1=0.7 PA10  du dk= 155 dung= 155 hoa=0
+      P2 w1=0.9 PA1   du dk= 217 dung= 207 hoa=0

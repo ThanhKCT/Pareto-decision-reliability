@@ -1,0 +1,16 @@
+mat,phuong_phap,trong_so,so_lan_bo,so_lan_doi,ti_le_bo,so_lan_them_troi,so_lan_doi_them,ti_le_them
+SS70,TOPSIS-vec,Bang nhau,16,0,0,834,143,0.171463
+SS70,TOPSIS-mm,Bang nhau,16,1,0.0625,834,224,0.268585
+SS70,VIKOR,Bang nhau,16,1,0.0625,829,288,0.347407
+SS70,Ly tuong,Bang nhau,16,1,0.0625,857,260,0.303384
+SS70,Diem gay,-,16,1,0.0625,0,0,nan
+W100,TOPSIS-vec,Bang nhau,74,0,0,826,0,0
+W100,TOPSIS-mm,Bang nhau,74,0,0,841,66,0.078478
+W100,VIKOR,Bang nhau,74,0,0,790,148,0.187342
+W100,Ly tuong,Bang nhau,74,0,0,839,125,0.148987
+W100,Diem gay,-,74,0,0,0,0,nan
+P2,TOPSIS-vec,Bang nhau,33,0,0,874,0,0
+P2,TOPSIS-mm,Bang nhau,33,1,0.030303,874,215,0.245995
+P2,VIKOR,Bang nhau,33,1,0.030303,871,247,0.283582
+P2,Ly tuong,Bang nhau,33,1,0.030303,867,214,0.246828
+P2,Diem gay,-,33,0,0,0,0,nan

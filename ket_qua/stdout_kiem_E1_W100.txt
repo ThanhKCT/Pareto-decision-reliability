@@ -1,0 +1,9 @@
+so phuong an khac nhau trong kho cac luot: 236
+trong 743 phuong an hong cua vet can: 0
+mat Pareto vet can (chi g=0): 58  (tep luu 59, co 1 diem bi phat)
+phuong an hong co trong kho luot va TROI mat vet can: 0
+diem kho luot so voi f vet can: lech 0 / 383
+x2>=1.00: ti le hong vet can 0.21; so phuong an kho luot o vung nay 236
+x2>=1.20: ti le hong vet can 0.27; so phuong an kho luot o vung nay 196
+x2>=1.24: ti le hong vet can 0.26; so phuong an kho luot o vung nay 153
+neu hong NGAU NHIEN: P(0/153 trung) = 5.86e-21

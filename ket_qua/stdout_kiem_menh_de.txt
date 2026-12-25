@@ -1,0 +1,5 @@
+TOPSIS-mm  du dieu kien  2406  chon dung  2406
+Ly tuong   du dieu kien  2317  chon dung  2317
+VIKOR      du dieu kien  2466  chon dung  2466
+Diem gay   du dieu kien   507  chon dung   507
+TOPSIS-vec du dieu kien  2400  chon dung  2348

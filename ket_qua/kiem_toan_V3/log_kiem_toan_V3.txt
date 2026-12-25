@@ -1,0 +1,224 @@
+=== (B) SO LUOT, SO MAT, DON VI QUAN SAT
+SS70  so mat =  600 | so luot doc lap (run) =  600 | so thuat toan/cau hinh = ['B-MOSFOA', 'E-MOSFOA', 'E-MOSFOA-DE', 'NSGA-II', 'RS'] | moc FE = [500, 1000, 2000, 4000] | mat rong = 0
+W100  so mat =  240 | so luot doc lap (run) =   60 | so thuat toan/cau hinh = ['E-MOSFOA', 'MOFDA'] | moc FE = [1000, 2500, 5000, 12550] | mat rong = 0
+P2    so mat =  640 | so luot doc lap (run) =  160 | so thuat toan/cau hinh = ['B-MOSFOA-N10', 'B-MOSFOA-N20', 'E-MOSFOA-N10', 'E-MOSFOA-N20', 'GDE3-N10', 'GDE3-N20', 'NSGA-II-N10', 'NSGA-II-N20'] | moc FE = [250, 500, 750, 1000] | mat rong = 0
+TONG mat = 1480 | TONG luot = 820
+Thuat toan khac nhau: 7 ['B-MOSFOA', 'E-MOSFOA', 'E-MOSFOA-DE', 'GDE3', 'MOFDA', 'NSGA-II', 'RS']
+W100 E-MOSFOA: so kho luu tru vong 1 khac nhau giua 30 luot = 30
+W100 MOFDA: so kho luu tru vong 1 khac nhau giua 30 luot = 30
+W100 E-MOSFOA FE= 1000: so mat khac nhau 30/30
+W100 E-MOSFOA FE= 2500: so mat khac nhau 30/30
+W100 E-MOSFOA FE= 5000: so mat khac nhau 27/30
+W100 E-MOSFOA FE=12550: so mat khac nhau 5/30
+W100 MOFDA    FE= 1000: so mat khac nhau 30/30
+W100 MOFDA    FE= 2500: so mat khac nhau 30/30
+W100 MOFDA    FE= 5000: so mat khac nhau 30/30
+W100 MOFDA    FE=12550: so mat khac nhau 30/30
+
+=== (F) MAT THAM CHIEU
+SS70  n=17  f1 799.8..1051.05  f2 92.8416..99.4695
+      khong troi noi bo: True; vec-to phan biet: True
+W100  n=75  f1 3397.32..5189.36  f2 9.83292..14.1045
+      khong troi noi bo: True; vec-to phan biet: True
+P2    n=34  f1 12.6767..34.303  f2 9.0837..22.954
+      khong troi noi bo: True; vec-to phan biet: True
+W100 tong 4080, tinh duoc 4080, kha thi 313
+W100 cu: tinh duoc 3337, loi 743, kha thi 253, mat 58 diem
+W100 mat moi so voi cu: them 19, loai 2; diem bien cu [[3397.3156, 14.1045], [5189.3589, 9.8329]] / moi [[3397.3156, 14.1045], [5189.3589, 9.8329]]
+Danh sach chay lai: 823 dong, doi chung 80, chay lai loi 743
+  (chi so goc 1-based) doi chung: 80 co gia tri cu, sai lech tuong doi max = 2.67e-12 | 743 PA chay lai: cu loi 743/743, moi tinh duoc 743
+
+=== (G3) KIEM GIA THIET G3 VA "F_r KHONG TROI" TREN MOI MAT
+SS70  diem xet 7318 | vi pham G3: 0 (do vuot tuong doi lon nhat 0.00e+00) | mat co diem bi troi noi bo: 0
+W100  diem xet 9681 | vi pham G3: 0 (do vuot tuong doi lon nhat 0.00e+00) | mat co diem bi troi noi bo: 0
+P2    diem xet 16556 | vi pham G3: 0 (do vuot tuong doi lon nhat 0.00e+00) | mat co diem bi troi noi bo: 0
+P2: sai lech tuong doi lon nhat giua diem nhat ky va diem mat tham chieu "trung" = 5.28e-06
+
+=== (A) MENH DE 1 TREN DU LIEU (cai dat doc lap)
+TOPSIS-mm  du dieu kien  2406  chon dung  2406  (so cap (mat, w, F_r) KHAC NHAU: 1454)
+      SS70  w1=0.1 x_ref*=PA15   n= 174 dung= 174
+      SS70  w1=0.3 x_ref*=PA14   n= 172 dung= 172
+      SS70  w1=0.5 x_ref*=PA9    n= 182 dung= 182
+      SS70  w1=0.7 x_ref*=PA1    n= 188 dung= 188
+      SS70  w1=0.9 x_ref*=PA1    n= 188 dung= 188
+      W100  w1=0.1 x_ref*=PA75   n= 142 dung= 142
+      W100  w1=0.3 x_ref*=PA55   n= 135 dung= 135
+      W100  w1=0.5 x_ref*=PA25   n= 140 dung= 140
+      W100  w1=0.7 x_ref*=PA25   n= 140 dung= 140
+      W100  w1=0.9 x_ref*=PA10   n= 140 dung= 140
+      P2    w1=0.1 x_ref*=PA33   n= 125 dung= 125
+      P2    w1=0.3 x_ref*=PA28   n= 123 dung= 123
+      P2    w1=0.5 x_ref*=PA17   n= 185 dung= 185
+      P2    w1=0.7 x_ref*=PA10   n= 155 dung= 155
+      P2    w1=0.9 x_ref*=PA1    n= 217 dung= 217
+Ly tuong   du dieu kien  2317  chon dung  2317  (so cap (mat, w, F_r) KHAC NHAU: 1366)
+      SS70  w1=0.1 x_ref*=PA15   n= 174 dung= 174
+      SS70  w1=0.3 x_ref*=PA14   n= 172 dung= 172
+      SS70  w1=0.5 x_ref*=PA9    n= 182 dung= 182
+      SS70  w1=0.7 x_ref*=PA8    n= 187 dung= 187
+      SS70  w1=0.9 x_ref*=PA1    n= 188 dung= 188
+      W100  w1=0.1 x_ref*=PA73   n= 137 dung= 137
+      W100  w1=0.3 x_ref*=PA55   n= 135 dung= 135
+      W100  w1=0.5 x_ref*=PA25   n= 140 dung= 140
+      W100  w1=0.7 x_ref*=PA25   n= 140 dung= 140
+      W100  w1=0.9 x_ref*=PA10   n= 140 dung= 140
+      P2    w1=0.1 x_ref*=PA33   n= 125 dung= 125
+      P2    w1=0.3 x_ref*=PA26   n=  96 dung=  96
+      P2    w1=0.5 x_ref*=PA17   n= 185 dung= 185
+      P2    w1=0.7 x_ref*=PA13   n= 159 dung= 159
+      P2    w1=0.9 x_ref*=PA2    n= 157 dung= 157
+Diem gay   du dieu kien   507  chon dung   507  (so cap (mat, w, F_r) KHAC NHAU: 316)
+      SS70  w1=0.5 x_ref*=PA9    n= 182 dung= 182
+      W100  w1=0.5 x_ref*=PA25   n= 140 dung= 140
+      P2    w1=0.5 x_ref*=PA17   n= 185 dung= 185
+VIKOR      du dieu kien  2466  chon dung  2466  (so cap (mat, w, F_r) KHAC NHAU: 1513)
+      SS70  w1=0.1 x_ref*=PA15   n= 174 dung= 174
+      SS70  w1=0.3 x_ref*=PA14   n= 172 dung= 172
+      SS70  w1=0.5 x_ref*=PA9    n= 182 dung= 182
+      SS70  w1=0.7 x_ref*=PA8    n= 187 dung= 187
+      SS70  w1=0.9 x_ref*=PA1    n= 188 dung= 188
+      W100  w1=0.1 x_ref*=PA75   n= 142 dung= 142
+      W100  w1=0.3 x_ref*=PA55   n= 135 dung= 135
+      W100  w1=0.5 x_ref*=PA25   n= 140 dung= 140
+      W100  w1=0.7 x_ref*=PA25   n= 140 dung= 140
+      W100  w1=0.9 x_ref*=PA3    n= 140 dung= 140
+      P2    w1=0.1 x_ref*=PA34   n= 217 dung= 217
+      P2    w1=0.3 x_ref*=PA23   n=  88 dung=  88
+      P2    w1=0.5 x_ref*=PA17   n= 185 dung= 185
+      P2    w1=0.7 x_ref*=PA13   n= 159 dung= 159
+      P2    w1=0.9 x_ref*=PA1    n= 217 dung= 217
+TOPSIS-vec du dieu kien  2400  chon dung  2348  (so cap (mat, w, F_r) KHAC NHAU: 1449)
+      SS70  w1=0.1 x_ref*=PA14   n= 172 dung= 172
+      SS70  w1=0.3 x_ref*=PA8    n= 187 dung= 187
+      SS70  w1=0.5 x_ref*=PA1    n= 188 dung= 188
+      SS70  w1=0.7 x_ref*=PA1    n= 188 dung= 188
+      SS70  w1=0.9 x_ref*=PA1    n= 188 dung= 188
+      W100  w1=0.1 x_ref*=PA75   n= 142 dung= 142
+      W100  w1=0.3 x_ref*=PA55   n= 135 dung= 135
+      W100  w1=0.5 x_ref*=PA25   n= 140 dung= 140
+      W100  w1=0.7 x_ref*=PA24   n= 142 dung= 133
+      W100  w1=0.9 x_ref*=PA3    n= 140 dung= 140
+      P2    w1=0.1 x_ref*=PA33   n= 125 dung= 125
+      P2    w1=0.3 x_ref*=PA26   n=  96 dung=  63
+      P2    w1=0.5 x_ref*=PA17   n= 185 dung= 185
+      P2    w1=0.7 x_ref*=PA10   n= 155 dung= 155
+      P2    w1=0.9 x_ref*=PA1    n= 217 dung= 207
+Doi chieu lua chon voi mcdm.py tren moi mat, 5 muc w:
+   lech 0 / 31080 lua chon
+   (khong in dong nao o tren = khong co hoa diem tren F_ref trong luoi w1 0,001..0,999)
+
+=== (C1) BANG 4 (TOPSIS-mm, w = 0,5)
+SS70  (600) 182/182 | 41/206 | 0/6 | 0/206
+W100  (240) 140/140 | 61/61 | 0/2 | 0/37
+P2    (640) 185/185 | 156/171 | 0/32 | 0/252
+
+=== (C2) BANG 5 va cac so trong muc 4.2-4.3 (TOPSIS-mm, w = 0,5)
+SS70  B-MOSFOA       n=30 H= 73.3 [55.6- 85.8] Hbar= 93.0 A=100.0 H|A=22/30  thieu/chuan= 0.0/26.7 |df1| TB/max=0.28/1.05 du_bien= 73.3
+SS70  E-MOSFOA       n=30 H=100.0 [88.6-100.0] Hbar=100.0 A=100.0 H|A=30/30  thieu/chuan= 0.0/ 0.0 |df1| TB/max=0.00/0.00 du_bien=100.0
+SS70  E-MOSFOA-DE    n=30 H= 96.7 [83.3- 99.4] Hbar= 99.3 A=100.0 H|A=29/30  thieu/chuan= 0.0/ 3.3 |df1| TB/max=0.03/1.05 du_bien= 96.7
+SS70  NSGA-II        n=30 H= 33.3 [19.2- 51.2] Hbar= 85.2 A=100.0 H|A=10/30  thieu/chuan= 0.0/66.7 |df1| TB/max=0.70/1.05 du_bien= 33.3
+SS70  RS             n=30 H= 13.3 [ 5.3- 29.7] Hbar= 10.7 A= 13.3 H|A=4/4    thieu/chuan=86.7/ 0.0 |df1| TB/max=2.81/8.75 du_bien=  0.0
+W100  E-MOSFOA       n=30 H=100.0 [88.6-100.0] Hbar=100.0 A=100.0 H|A=30/30  thieu/chuan= 0.0/ 0.0 |df1| TB/max=0.00/0.00 du_bien=100.0
+W100  MOFDA          n=30 H=100.0 [88.6-100.0] Hbar= 96.3 A=100.0 H|A=30/30  thieu/chuan= 0.0/ 0.0 |df1| TB/max=0.00/0.00 du_bien= 83.3
+P2    B-MOSFOA-N10   n=20 H= 80.0 [58.4- 91.9] Hbar= 57.8 A= 85.0 H|A=16/17  thieu/chuan=15.0/ 5.0 |df1| TB/max=1.49/11.91 du_bien= 40.0
+P2    B-MOSFOA-N20   n=20 H= 80.0 [58.4- 91.9] Hbar= 47.8 A= 80.0 H|A=16/16  thieu/chuan=20.0/ 0.0 |df1| TB/max=0.86/5.96 du_bien= 50.0
+P2    E-MOSFOA-N10   n=20 H=100.0 [83.9-100.0] Hbar= 81.1 A=100.0 H|A=20/20  thieu/chuan= 0.0/ 0.0 |df1| TB/max=0.00/0.00 du_bien= 85.0
+P2    E-MOSFOA-N20   n=20 H=100.0 [83.9-100.0] Hbar= 61.7 A=100.0 H|A=20/20  thieu/chuan= 0.0/ 0.0 |df1| TB/max=0.00/0.00 du_bien= 70.0
+P2    GDE3-N10       n=20 H= 60.0 [38.7- 78.1] Hbar= 53.3 A= 60.0 H|A=12/12  thieu/chuan=40.0/ 0.0 |df1| TB/max=3.14/21.59 du_bien= 35.0
+P2    GDE3-N20       n=20 H= 75.0 [53.1- 88.8] Hbar= 79.4 A= 75.0 H|A=15/15  thieu/chuan=25.0/ 0.0 |df1| TB/max=1.67/17.57 du_bien= 75.0
+P2    NSGA-II-N10    n=20 H= 65.0 [43.3- 81.9] Hbar= 57.2 A= 65.0 H|A=13/13  thieu/chuan=35.0/ 0.0 |df1| TB/max=3.01/28.54 du_bien= 60.0
+P2    NSGA-II-N20    n=20 H= 95.0 [76.4- 99.1] Hbar= 78.9 A= 95.0 H|A=19/19  thieu/chuan= 5.0/ 0.0 |df1| TB/max=0.30/5.96 du_bien= 80.0
+W100 MOFDA H theo moc: [np.float64(13.3), np.float64(63.3), np.float64(93.3), np.float64(100.0)]
+W100 E-MOSFOA H theo moc: [np.float64(100.0), np.float64(100.0), np.float64(100.0), np.float64(100.0)]
+W100 MOFDA FE1000 |df1| max = 24.31 %
+SS70 NSGA-II FE= 500: A=22/30 H=9/30 du_bien=0/30 | (du bien & dung)=0 | chi co a=11 chi co b=1
+SS70 NSGA-II FE=1000: A=30/30 H=6/30 du_bien=2/30 | (du bien & dung)=2 | chi co a=23 chi co b=2
+SS70 NSGA-II FE=2000: A=30/30 H=4/30 du_bien=4/30 | (du bien & dung)=4 | chi co a=25 chi co b=0
+SS70 NSGA-II FE=4000: A=30/30 H=10/30 du_bien=10/30 | (du bien & dung)=10 | chi co a=20 chi co b=0
+SS70 NSGA-II chon sai khi co PA dung (moi moc): |df1| max 7.77 %, |df2| max 1.75 %
+SS70 FE4000 sai do chuan hoa: |df1| max 1.05 %, |df2| max 0.29 %
+P2 FE1000: so cau hinh co H|A = 100 %: 7/8
+Hoi tiec dC (TOPSIS-mm, w=0,5) tren moi mat: min -1.231e-06, max 0.3132, so gia tri am (< -1e-9): 341
+Chenh lech H lon nhat giua phuong phap min-max khac va TOPSIS-mm tai moc lon nhat: 5.0 diem % tai ('VIKOR', 'P2', 'B-MOSFOA-N10', np.float64(80.0), np.float64(75.0))
+   ... tren moi moc: 10.0 diem % tai ('VIKOR', 'P2', 'E-MOSFOA-N20', 500, np.float64(60.0), np.float64(50.0))
+
+=== (E) SPEARMAN IGD ~ dC THEO MOC, BOOTSTRAP THEO LUOT (2.000 lan)
+SS70  FE=  500 n=150 (luot doc lap 150) rho=0.73 [0.64; 0.80]  dC=0: 13 %
+SS70  FE= 1000 n=150 (luot doc lap 150) rho=0.69 [0.56; 0.79]  dC=0: 22 %
+SS70  FE= 2000 n=150 (luot doc lap 150) rho=0.86 [0.78; 0.92]  dC=0: 51 %
+SS70  FE= 4000 n=150 (luot doc lap 150) rho=0.89 [0.81; 0.94]  dC=0: 63 %
+W100  FE= 1000 n= 60 (luot doc lap  60) rho=0.76 [0.61; 0.85]  dC=0: 57 %
+W100  FE= 2500 n= 60 (luot doc lap  60) rho=0.49 [0.31; 0.64]  dC=0: 82 %
+W100  FE= 5000 n= 60 (luot doc lap  60) rho=0.25 [0.15; 0.41]  dC=0: 97 %
+W100  FE=12550 n= 60 (luot doc lap  60) rho = khong xac dinh (moi dC = 0)
+P2    FE=  250 n=160 (luot doc lap 160) rho=0.59 [0.46; 0.69]  dC=0: 19 %
+P2    FE=  500 n=160 (luot doc lap 160) rho=0.59 [0.47; 0.70]  dC=0: 46 %
+P2    FE=  750 n=160 (luot doc lap 160) rho=0.48 [0.34; 0.60]  dC=0: 66 %
+P2    FE= 1000 n=160 (luot doc lap 160) rho=0.37 [0.21; 0.50]  dC=0: 82 %
+
+=== (D) MUC 3 - LUA CHON TREN MAT THAM CHIEU, TRONG SO, BANG 3
+SS70  w=0,5: {'TOPSIS-mm': 9, 'TOPSIS-vec': 1, 'Ly tuong': 9, 'VIKOR': 9, 'Diem gay': 9}  | PA (TOPSIS-mm) = [886.65, 94.908]
+      pham vi tuong doi f1 31.4 %, f2 7.1 %; ty so 4.40
+      entropy(loi ich mm) 0.332/0.668 | CRITIC 0.433/0.567 (ddof=1) | Pearson -0.93 | mcdm.w_entropy (sau sua 22/12) 0.332/0.668
+      CRITIC voi ddof=0: 0.433/0.567
+      entropy -> {'TOPSIS-mm': 14, 'VIKOR': 14, 'Ly tuong': 14, 'TOPSIS-vec': 8}
+      CRITIC -> {'TOPSIS-mm': 9, 'VIKOR': 9, 'Ly tuong': 9, 'TOPSIS-vec': 1}
+W100  w=0,5: {'TOPSIS-mm': 25, 'TOPSIS-vec': 25, 'Ly tuong': 25, 'VIKOR': 25, 'Diem gay': 25}  | PA (TOPSIS-mm) = [3691.184, 12.083]
+      pham vi tuong doi f1 52.7 %, f2 43.4 %; ty so 1.21
+      entropy(loi ich mm) 0.580/0.420 | CRITIC 0.528/0.472 (ddof=1) | Pearson -0.98 | mcdm.w_entropy (sau sua 22/12) 0.580/0.420
+      CRITIC voi ddof=0: 0.528/0.472
+      entropy -> {'TOPSIS-mm': 25, 'VIKOR': 25, 'Ly tuong': 25, 'TOPSIS-vec': 25}
+      CRITIC -> {'TOPSIS-mm': 25, 'VIKOR': 25, 'Ly tuong': 25, 'TOPSIS-vec': 25}
+P2    w=0,5: {'TOPSIS-mm': 17, 'TOPSIS-vec': 17, 'Ly tuong': 17, 'VIKOR': 17, 'Diem gay': 17}  | PA (TOPSIS-mm) = [18.876, 13.645]
+      pham vi tuong doi f1 170.6 %, f2 152.7 %; ty so 1.12
+      entropy(loi ich mm) 0.434/0.566 | CRITIC 0.476/0.524 (ddof=1) | Pearson -0.93 | mcdm.w_entropy (sau sua 22/12) 0.434/0.566
+      CRITIC voi ddof=0: 0.476/0.524
+      entropy -> {'TOPSIS-mm': 20, 'VIKOR': 18, 'Ly tuong': 18, 'TOPSIS-vec': 18}
+      CRITIC -> {'TOPSIS-mm': 18, 'VIKOR': 18, 'Ly tuong': 18, 'TOPSIS-vec': 17}
+SS70  TOPSIS-mm so PA P>5%:  5 | P(PA chon) 0.08 | khoang 0.430-0.513 (rong 0.083) | so diem luoi ngoai khoang van chon PA: 0
+SS70  VIKOR     so PA P>5%:  5 | P(PA chon) 0.10 | khoang 0.403-0.508 (rong 0.105) | so diem luoi ngoai khoang van chon PA: 0
+SS70  Ly tuong  so PA P>5%:  7 | P(PA chon) 0.11 | khoang 0.399-0.514 (rong 0.115) | so diem luoi ngoai khoang van chon PA: 0
+      dong thuan TOPSIS-mm-VIKOR: 86 %
+      dong thuan TOPSIS-mm-Ly tuong: 69 %
+W100  TOPSIS-mm so PA P>5%:  6 | P(PA chon) 0.26 | khoang 0.451-0.703 (rong 0.252) | so diem luoi ngoai khoang van chon PA: 0
+W100  VIKOR     so PA P>5%:  5 | P(PA chon) 0.34 | khoang 0.428-0.771 (rong 0.343) | so diem luoi ngoai khoang van chon PA: 0
+W100  Ly tuong  so PA P>5%:  4 | P(PA chon) 0.30 | khoang 0.446-0.742 (rong 0.296) | so diem luoi ngoai khoang van chon PA: 0
+      dong thuan TOPSIS-mm-VIKOR: 68 %
+      dong thuan TOPSIS-mm-Ly tuong: 59 %
+P2    TOPSIS-mm so PA P>5%: 11 | P(PA chon) 0.12 | khoang 0.483-0.602 (rong 0.119) | so diem luoi ngoai khoang van chon PA: 0
+P2    VIKOR     so PA P>5%:  9 | P(PA chon) 0.13 | khoang 0.488-0.619 (rong 0.131) | so diem luoi ngoai khoang van chon PA: 0
+P2    Ly tuong  so PA P>5%: 11 | P(PA chon) 0.14 | khoang 0.481-0.623 (rong 0.142) | so diem luoi ngoai khoang van chon PA: 0
+      dong thuan TOPSIS-mm-VIKOR: 51 %
+      dong thuan TOPSIS-mm-Ly tuong: 65 %
+ch2_dao_hang.csv (mau so phep them PA bi troi):
+   SS70  TOPSIS-vec bo: 0/16 | them: 143/834 = 0.171463
+   SS70  TOPSIS-mm  bo: 1/16 | them: 224/834 = 0.268585
+   SS70  VIKOR      bo: 1/16 | them: 288/829 = 0.347407
+   SS70  Ly tuong   bo: 1/16 | them: 260/857 = 0.303384
+   SS70  Diem gay   bo: 1/16 | them: 0/0 = nan
+   W100  TOPSIS-vec bo: 0/74 | them: 0/826 = 0
+   W100  TOPSIS-mm  bo: 0/74 | them: 66/841 = 0.078478
+   W100  VIKOR      bo: 0/74 | them: 148/790 = 0.187342
+   W100  Ly tuong   bo: 0/74 | them: 125/839 = 0.148987
+   W100  Diem gay   bo: 0/74 | them: 0/0 = nan
+   P2    TOPSIS-vec bo: 0/33 | them: 0/874 = 0
+   P2    TOPSIS-mm  bo: 1/33 | them: 215/874 = 0.245995
+   P2    VIKOR      bo: 1/33 | them: 247/871 = 0.283582
+   P2    Ly tuong   bo: 1/33 | them: 214/867 = 0.246828
+   P2    Diem gay   bo: 0/33 | them: 0/0 = nan
+   bo 1 PA SS70  TOPSIS-mm doi lua chon khi bo PA [17] (n=17)
+   bo 1 PA SS70  VIKOR     doi lua chon khi bo PA [17] (n=17)
+   bo 1 PA SS70  Ly tuong  doi lua chon khi bo PA [17] (n=17)
+   bo 1 PA W100  TOPSIS-mm doi lua chon khi bo PA [] (n=75)
+   bo 1 PA W100  VIKOR     doi lua chon khi bo PA [] (n=75)
+   bo 1 PA W100  Ly tuong  doi lua chon khi bo PA [] (n=75)
+   bo 1 PA P2    TOPSIS-mm doi lua chon khi bo PA [1] (n=34)
+   bo 1 PA P2    VIKOR     doi lua chon khi bo PA [1] (n=34)
+   bo 1 PA P2    Ly tuong  doi lua chon khi bo PA [1] (n=34)
+
+=== THU NGHIEM TU NHIEN W100 (mat 58 cu la F_r)
+TOPSIS-mm  giu nguyen 100.0 % ; khi chua x*: 10000/10000
+VIKOR      giu nguyen 100.0 % ; khi chua x*: 10000/10000
+Ly tuong   giu nguyen 96.2 % ; khi chua x*: 9623/9623
+TOPSIS-vec giu nguyen 96.4 % ; khi chua x*: 9642/10000
+Diem gay: True
